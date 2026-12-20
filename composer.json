@@ -1,0 +1,61 @@
+{
+    "name": "arsam/laravel",
+    "description": "Official modern Laravel SDK for the Arsam M2M Fintech & Identity Verification API (v1).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "arsam",
+        "laravel",
+        "fintech",
+        "shahkar",
+        "kyc",
+        "kyb",
+        "iban",
+        "postal-code",
+        "sdk"
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.21",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^3.8|^4.0",
+        "pestphp/pest-plugin-arch": "^3.1|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Arsam\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Arsam\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Arsam\\Laravel\\ArsamServiceProvider"
+            ],
+            "aliases": {
+                "Arsam": "Arsam\\Laravel\\Facades\\Arsam"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "pint": "vendor/bin/pint",
+        "pint:test": "vendor/bin/pint --test"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
