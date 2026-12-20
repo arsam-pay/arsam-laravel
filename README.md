@@ -1,6 +1,18 @@
 # Arsam Laravel SDK (`arsam/laravel`)
 
+[![Tests](https://github.com/arsam-pay/arsam-laravel/actions/workflows/tests.yml/badge.svg)](https://github.com/arsam-pay/arsam-laravel/actions/workflows/tests.yml)
+[![PHP Version](https://img.shields.io/badge/php-8.3%2B-777bb4?style=flat-square)](https://www.php.net/)
+[![Laravel](https://img.shields.io/badge/laravel-12.x%20%7C%2013.x-ff2d20?style=flat-square)](https://laravel.com/)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-10b981?style=flat-square)](#package-development--quality-checks)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](LICENSE)
+
 Official modern Laravel SDK for the **Arsam M2M Fintech & Identity Verification API (`v1`)**. Built for **Laravel 12.x / 13.x** and **PHP 8.3+** with strict typing, `final readonly` DTOs, backed enums, typed RFC 9457 exceptions, and safe retry semantics.
+
+> **Documentation:**
+> - **Full Laravel SDK Guide:** [arsam.tech/docs/sdks/laravel](https://arsam.tech/docs/sdks/laravel)
+> - **Complete M2M API Reference (`v1`):** [arsam.tech/docs/v1](https://arsam.tech/docs/v1)
+> - **AI-Ready Spec (`llms.txt`):** [arsam.tech/docs/llms.txt](https://arsam.tech/docs/llms.txt)
+> - **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
@@ -273,4 +285,11 @@ SDK major versions align 1:1 with Arsam API major versions:
 - `arsam/laravel` **`1.x`** → Arsam API **`/v1`**
 - Future `arsam/laravel` **`2.x`** → Arsam API **`/v2`**
 
-See the full API reference at [arsam.tech/docs](https://arsam.tech/docs).
+## Documentation & Support
+
+- **Laravel SDK Docs:** [arsam.tech/docs/sdks/laravel](https://arsam.tech/docs/sdks/laravel)
+- **API Reference (`v1`):** [arsam.tech/docs/v1](https://arsam.tech/docs/v1)
+- **API Changelog:** [arsam.tech/docs/changelog](https://arsam.tech/docs/changelog)
+- **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Security Policy:** [SECURITY.md](SECURITY.md)
+- **License:** [MIT](LICENSE)
