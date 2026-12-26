@@ -135,6 +135,7 @@ final class ArsamClient
         $base = rtrim($this->baseUrl, '/');
 
         $request = Http::baseUrl($base)
+            ->withUserAgent('arsam-laravel-sdk/1.0')
             ->acceptJson()
             ->asJson()
             ->timeout($this->timeout)
@@ -143,6 +144,13 @@ final class ArsamClient
         if ($authenticated) {
             if (trim($this->apiKey) === '') {
                 throw new InvalidArgumentException('Arsam API key is not configured. Set ARSAM_API_KEY or use Arsam::withApiKey($businessKey).');
+            }
+
+            $scheme = strtolower((string) parse_url($base, PHP_URL_SCHEME));
+            $host = strtolower((string) parse_url($base, PHP_URL_HOST));
+            $isLocal = in_array($host, ['localhost', '127.0.0.1', '::1'], true);
+            if ($scheme !== 'https' && ! $isLocal) {
+                throw new InvalidArgumentException('Arsam API base URL must use HTTPS when sending API keys.');
             }
 
             $request = $request->withToken($this->apiKey);
